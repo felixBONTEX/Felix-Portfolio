@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio website for Sir Felix, showcasing profile, skills, projects, and contact information." />
+  <title>Sir Felix | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Gives the footer a strong dark base to clearly close the page. */
+    footer {
+      background: linear-gradient(180deg, #0f1f1a, #122620);
+      color: #f5efe6;
+      padding: 3rem 1.5rem 2rem;
+    }
+
+    /* Centers the footer content and keeps it readable on wide screens. */
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* Creates two clean footer columns for links and social profiles. */
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 2rem;
+      margin-bottom: 2rem;
+      text-align: left;
+    }
+
+    /* Styles the footer headings so they stand out without overpowering. */
+    footer h2 {
+      margin: 0 0 1rem;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #f9d342;
+    }
+
+    /* Removes default bullets and spaces list items evenly. */
+    footer ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    /* Lays out the quick links in a simple vertical stack. */
+    footer nav {
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    /* Uses a warm accent color so footer links remain visible and branded. */
+    footer a {
+      color: #f9d342;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Adds a clear hover state for better usability. */
+    footer a:hover {
+      color: #ffffff;
+    }
+
+    /* Separates the copyright from the link area with a subtle border. */
+    .footer-bottom {
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(245, 239, 230, 0.16);
+      text-align: center;
+    }
+
+    /* Softens the final footer text to create hierarchy. */
+    footer p {
+      margin: 0;
+      color: #d9d5cd;
+    }
+
+    /* Stacks footer columns neatly on smaller screens. */
+    @media (max-width: 700px) {
+      .footer-grid {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body
+  style="margin: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f7f4ee; color: #1f2933; line-height: 1.6;">
+  <!-- Inline styles are used here to keep header styling directly on the header section, as requested. -->
+  <header
+    style="background: linear-gradient(135deg, #102019, #18392f 55%, #21503f); padding: 1.25rem 2rem; position: sticky; top: 0; z-index: 10; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);">
+    <nav aria-label="Primary navigation"
+      style="max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;">
+      <a href="#home"
+        style="color: #f9d342; text-decoration: none; font-size: 1.4rem; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase;">
+        Sir Felix
+      </a>
+
+      <ul style="list-style: none; margin: 0; padding: 0; display: flex; gap: 0.65rem; flex-wrap: wrap;">
+        <li><a href="#home"
+            style="color: #f5efe6; text-decoration: none; font-weight: 600; padding: 0.55rem 0.9rem; border-radius: 999px; background: rgba(255, 255, 255, 0.06); display: inline-block;">Home</a>
+        </li>
+        <li><a href="#about"
+            style="color: #f5efe6; text-decoration: none; font-weight: 600; padding: 0.55rem 0.9rem; border-radius: 999px; background: rgba(255, 255, 255, 0.06); display: inline-block;">About</a>
+        </li>
+        <li><a href="#skills"
+            style="color: #f5efe6; text-decoration: none; font-weight: 600; padding: 0.55rem 0.9rem; border-radius: 999px; background: rgba(255, 255, 255, 0.06); display: inline-block;">Skills</a>
+        </li>
+        <li><a href="#projects"
+            style="color: #f5efe6; text-decoration: none; font-weight: 600; padding: 0.55rem 0.9rem; border-radius: 999px; background: rgba(255, 255, 255, 0.06); display: inline-block;">Projects</a>
+        </li>
+        <li><a href="#contact"
+            style="color: #102019; text-decoration: none; font-weight: 700; padding: 0.55rem 1rem; border-radius: 999px; background: #f9d342; display: inline-block;">Contact</a>
+        </li>
+    
+      </ul>
+      <button>
+        <a href="sign-up-html"style="
+        background-color:
+        padding:1rem;
+        font-size:0.7rem;
+        border:none;
+        border-radius:2rem;
+        cursor:pointer;
+        font-weight:500;
+        padding-bottom: 1rem;
+        display:incline-block;
+        text-decoration:none;
+        ">sign-up</a>
+
+      </button>
+    </nav>
+
+  </header>
+
+  <main>
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="hero-copy">
+          <!-- <p class="eyebrow">Front-End Developer | Creative Problem Solver</p> -->
+          <h1 id="hero-title">Building clean, modern websites that feel as good as they look.</h1>
+          <p>
+            I am Sir Felix, a developer focused on creating responsive,
+            accessible, and user-friendly web experiences for people and brands.
+          </p>
+          <p>
+            I enjoy turning ideas into polished interfaces with strong visual
+            structure, smooth interactions, and maintainable code.
+          </p>
+          <div class="cta-group">
+            <a href="#projects">View Projects</a>
+            <a href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img src="my-image.webp" alt="Portrait of Sir Felix" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title">About Me</h2>
+      <p>
+        I am passionate about web development and committed to writing
+        maintainable, standards-based code. My goal is to create digital
+        experiences that are both visually appealing and easy to use.
+      </p>
+      <p>
+        I value continuous learning, collaboration, and building solutions that
+        solve real problems effectively.
+      </p>
+    </section>
+
+    <div class="dual-section-grid">
+      <section id="skills" class="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <p>Here are some of the technologies and strengths I bring to projects:</p>
+        <ul>
+          <li>HTML5 and semantic markup</li>
+          <li>CSS3 and responsive design</li>
+          <li>JavaScript fundamentals</li>
+          <li>Version control with Git and GitHub</li>
+          <li>Problem-solving and attention to detail</li>
+        </ul>
+      </section>
+
+      <section id="projects" class="project" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+
+        <article>
+          <h3>Personal Portfolio Website</h3>
+          <p>
+            A responsive portfolio website designed to present my profile,
+            skills, and project work in a clear and professional way.
+          </p>
+        </article>
+
+        <article>
+          <h3>Landing Page Project</h3>
+          <p>
+            A modern landing page built with a focus on layout structure,
+            readability, and mobile-friendly design.
+          </p>
+        </article>
+      </section>
+    </div>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>If you would like to work with me or learn more, feel free to reach out.</p>
+
+      <form class="contact-form">
+      <form>
+        <div>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+        </div>
+
+        <div>
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email address" required />
+        </div>
+
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <section aria-labelledby="social-links-title">
+          <h2 id="social-links-title">Follow Me</h2>
+          <ul>
+            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="quick-links-title">
+          <h2 id="quick-links-title">Quick Links</h2>
+          <nav aria-label="Footer navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+            <button style="background: #5f5c24;color: #1f2933;border:none;padding: 0.5rem;border-radius: 80px;cursor: pointer;">
+              <a href="/Portfolio/signup.html"style=color:none;text-decoration:none;></a>
+            </button>
+          </nav>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sir Felix. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,361 @@
+/* Keeps sizing predictable only inside the main content area. */
+main,
+main * {
+  box-sizing: border-box;
+}
+
+/* Creates a centered main layout with soft page-level background glow. */
+main {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 2.75rem 1.5rem 4rem;
+  background:
+    radial-gradient(circle at top left, rgba(249, 211, 66, 0.16), transparent 24%),
+    radial-gradient(circle at 85% 10%, rgba(33, 80, 63, 0.12), transparent 20%);
+}
+
+/* Styles each section like a professional card with soft depth. */
+main section {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(16, 32, 25, 0.08);
+  border-radius: 30px;
+  padding: 2.25rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 20px 50px rgba(16, 32, 25, 0.08);
+  backdrop-filter: blur(6px);
+}
+
+/* Keeps heading color and spacing consistent through the page. */
+main h1,
+main h2,
+main h3 {
+  margin-top: 0;
+  color: #102019;
+  line-height: 1.15;
+}
+
+/* Prevents images from stretching beyond their containers. */
+main img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Turns the hero into a bold two-column intro section. */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top right, rgba(249, 211, 66, 0.35), transparent 24%),
+    radial-gradient(circle at bottom left, rgba(29, 67, 54, 0.18), transparent 28%),
+    linear-gradient(135deg, #fffdf8 0%, #f3ebdf 40%, #e9f0eb 100%);
+}
+
+/* Adds a subtle glowing shape to make the hero feel more dynamic. */
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  right: -90px;
+  top: -120px;
+  border-radius: 50%;
+  background: rgba(249, 211, 66, 0.18);
+  filter: blur(10px);
+}
+
+/* Places hero text on the left and the portrait on the right. */
+.hero-content {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 420px);
+  align-items: center;
+  gap: 2.5rem;
+}
+
+/* Narrows the copy column for better readability. */
+.hero-copy {
+  max-width: 620px;
+}
+
+/* Styles the small intro label above the main heading. */
+.eyebrow {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(16, 32, 25, 0.08);
+  color: #1d4336;
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Makes the hero heading visually striking with animated gradient text. */
+.hero h1 {
+  margin-bottom: 1rem;
+  font-size: clamp(2.5rem, 5vw, 4.8rem);
+  background: linear-gradient(90deg, #102019, #1d4336, #f9d342, #102019);
+  background-size: 220% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: heading-shimmer 6s linear infinite, heading-rise 1s ease-out both;
+}
+
+/* Smoothly reveals the hero heading when the page loads. */
+@keyframes heading-rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Moves the gradient through the heading so it feels alive. */
+@keyframes heading-shimmer {
+  0% {
+    background-position: 0% center;
+  }
+
+  100% {
+    background-position: 220% center;
+  }
+}
+
+/* Gives hero paragraph text comfortable width and softer contrast. */
+.hero p {
+  margin: 0 0 1rem;
+  color: #425466;
+  font-size: 1.05rem;
+}
+
+/* Centers the portrait column while preserving balance in the layout. */
+.hero-visual {
+  display: flex;
+  justify-content: center;
+}
+
+/* Frames the image inside a decorative card for a premium look. */
+.hero-image-card {
+  width: min(100%, 380px);
+  padding: 1rem;
+  border-radius: 30px;
+  background:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.96), rgba(249, 211, 66, 0.18));
+  border: 1px solid rgba(16, 32, 25, 0.08);
+  box-shadow: 0 24px 48px rgba(16, 32, 25, 0.12);
+}
+
+/* Gives the portrait rounded corners and a layered shadow. */
+.hero img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 24px;
+  box-shadow: 0 18px 34px rgba(16, 32, 25, 0.18);
+}
+
+/* Aligns the main hero actions cleanly under the intro text. */
+.cta-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.75rem;
+}
+
+/* Styles the hero links like polished action buttons. */
+.cta-group a {
+  display: inline-block;
+  padding: 0.95rem 1.45rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+/* Highlights the primary action with a strong dark button. */
+.cta-group a:first-child {
+  background: #102019;
+  color: #ffffff;
+}
+
+/* Uses the accent color for the secondary action. */
+.cta-group a:last-child {
+  background: #f9d342;
+  color: #102019;
+}
+
+/* Adds a subtle lift effect when users hover the actions. */
+.cta-group a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(16, 32, 25, 0.16);
+}
+
+/* Softens the body text inside the supporting information sections. */
+.about p,
+.project p,
+.contact p,
+.skills p {
+  color: #4d5b6a;
+}
+
+/* Adds a two-column grid for the skills and projects sections. */
+.dual-section-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.9fr) minmax(320px, 1.1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Removes extra bottom margin because the grid handles spacing here. */
+.dual-section-grid section {
+  margin-bottom: 0;
+  height: 100%;
+}
+
+/* Gives the skills list a neat layout with comfortable spacing. */
+.skills ul {
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+/* Styles each skill as a small pill-like card. */
+.skills li {
+  padding: 0.95rem 1rem;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #fffefa, #f5eee3);
+  border: 1px solid #eadfcf;
+  color: #334155;
+  font-weight: 600;
+}
+
+/* Spaces project cards inside the projects section. */
+.project {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Turns each project into a polished highlight card. */
+.project article {
+  padding: 1.35rem;
+  border: 1px solid #e8e0d3;
+  border-radius: 20px;
+  background:
+    linear-gradient(180deg, #fffefa, #f8f3eb);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Adds hover depth so project cards feel interactive. */
+.project article:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 26px rgba(16, 32, 25, 0.08);
+}
+
+/* Strengthens the project title hierarchy. */
+.project h3 {
+  margin-bottom: 0.55rem;
+}
+
+/* Uses a neat grid to keep the contact form aligned and tidy. */
+.contact form {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+/* Keeps each form label and field visually grouped. */
+.contact div {
+  display: grid;
+  gap: 0.45rem;
+}
+
+/* Makes form labels clear and accessible. */
+.contact label {
+  font-weight: 600;
+  color: #102019;
+}
+
+/* Styles text fields with soft borders and enough padding for comfort. */
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border: 1px solid #cfc6b8;
+  border-radius: 14px;
+  font: inherit;
+  background: #fffdf9;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Makes focused inputs easier to identify while typing. */
+.contact input:focus,
+.contact textarea:focus {
+  outline: none;
+  border-color: #f9d342;
+  box-shadow: 0 0 0 4px rgba(249, 211, 66, 0.2);
+}
+
+/* Styles the form button to match the rest of the page. */
+.contact button {
+  justify-self: start;
+  padding: 0.95rem 1.5rem;
+  border: none;
+  border-radius: 999px;
+  background: #102019;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+/* Adds hover feedback to the send button. */
+.contact button:hover {
+  background: #1d4336;
+  transform: translateY(-1px);
+}
+
+/* Adjusts the layout for tablets and smaller laptops. */
+@media (max-width: 900px) {
+  .hero-content,
+  .dual-section-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy {
+    max-width: none;
+  }
+}
+
+/* Tightens spacing and keeps the design clean on phones. */
+@media (max-width: 768px) {
+  main {
+    padding: 2rem 1rem 3rem;
+  }
+
+  main section {
+    padding: 1.5rem;
+    border-radius: 24px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.2rem, 10vw, 3.4rem);
+  }
+
+  .hero-visual {
+    order: -1;
+  }
+
+  .cta-group {
+    justify-content: flex-start;
+  }
+}
